@@ -8,6 +8,13 @@
   box-sizing: border-box;
 }
 
+hr {  
+  border: none;             
+  height: 1px;              
+  background-color: #ccc;  
+  width: 100%; 
+}
+
 body {
   font-family: 'Poppins', sans-serif;
   font-size: 16px;
@@ -29,6 +36,7 @@ header h1 {
 }
 
 .container {
+  width:100%
   max-width: 500px;
   margin: 30px auto;
   padding: 20px;
@@ -39,6 +47,8 @@ header h1 {
 }
 
 /* Form & Input */
+
+
 .form-input {
   width: 100%;
   font-size: 18px;
@@ -63,16 +73,17 @@ header h1 {
 
 /* Buttons */
 .btn {
-  background-color: #333;
-  color: #fff;
+  background-color: transparent;
+  /*color: #fff;*/
   border: none;
   border-radius: 5px;
-  padding: 10px 20px;
+  padding: 10px 10px;
   cursor: pointer;
+  font-size:20px;
 }
 
 .btn:hover {
-  background-color: #444;
+  color: red;
 }
 
 .btn-link {
@@ -100,6 +111,17 @@ header h1 {
   background-color: #f1f1f1;
 }
 
+#clearAll {
+  color: red;
+  /*display:inline;*/
+  float: right;
+  margin-right: 15px;
+  border: 1px solid red;
+  border-radius: 50%;
+  padding:3px 7px;
+
+}
+
 .text-red {
   color: red;
 }
@@ -115,29 +137,32 @@ header h1 {
 .items li {
   display: flex;
   justify-content: space-between;
-  width: 45%;
-  /*border: 1px solid #ccc;
-  border-radius: 5px;*/
-  padding: 2px 15px;
-  margin: 5px 30px 5px 5px;/*0 5px 20px;*/
-  font-weight: 700;
+  width: 100%;
+  border-right: 8px solid gainsboro;
+  /*border-radius: 5px;*/
+  padding: 2px 15px 2px 2px;
+  margin: 2px 0px 0px 0px;
+  /*font-weight: 700;*/
   cursor: pointer;
 
   text-align:left;
 }
 
-.items li span{display: block;
+.items li span{
+  display: inline-block;
   /*margin: 0 auto; /* Centers the block element horizontally */
-  margin-left: 5%;
-  width: 85%;
+  margin-left: 0%;
+  /*width: 85%;*/
+  width: calc(100% - 40px); /* Adjust the width to account for the button */
+
 }
 
 .hidden {display:none;}
 
 .items li.hidden {display:none;}
 
+.bold {font-weight: 700;}
+
 @media (max-width: 500px) {
-  .items li {
-    width: 100%;
-  }
+
 }

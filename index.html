@@ -17,11 +17,11 @@
   <body>
     <div class="container">
       <header>
-        <img src="images/note.png" alt="" />
-        <h1>Shopping List</h1>
+        <!--<img src="images/note.png" alt="" />-->
+        <h1>Todo list</h1>
       </header>
       <form id="item-form">
-        <div class="form-control">
+        <div class="form-control hidden">
           <input
             type="text"
             class="form-input"
@@ -32,8 +32,14 @@
           />
         </div>
         <div class="form-control">
-          <button type="submit" class="btn hidden">
-            <i class="fa-solid fa-plus"></i> Add Item
+          <button id='btnAddtask' type="button" class="btn" title="New task">
+            <i class="fa-regular fa-square-check"></i>
+          </button>
+          <button id='btnAddHeading' type="button" class="btn" title="New heading">
+            <i class="fa-solid fa-section"></i>
+          </button>
+          <button id='clearAll' type="button" class="btn" title="Clear the list">
+            <i class="fa-solid fa-xmark"></i>
           </button>
         </div>
       </form>
@@ -46,6 +52,8 @@
           placeholder="Filter Items"
         />
       </div>
+
+      <hr>
 
       <ul id="item-list" class="items">
         <li>
@@ -74,7 +82,7 @@
         </li>
       </ul>
 
-      <button id="clear" class="btn-clear">Clear All</button>
+      <!--<button id="clear" class="btn-clear">Clear All</button>-->
     </div>
 
     <script src="script.js"></script>
