@@ -1,4 +1,4 @@
-# Todo list
+# Todoo list
 
 Simple all-JavaScript Todo list application based on a project challenge in the course [Modern Javascript From The Beginning | Udemy](https://www.udemy.com/course/modern-javascript-from-the-beginning)
 
